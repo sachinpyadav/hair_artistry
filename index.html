@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Hair Artistry (@hair.artistry.salon) — Chandiwali, Mumbai</title>
+  <meta name="description" content="Hair Artistry (@hair.artistry.salon) — Sangharsh Nagar, Chandiwali, Mumbai 400072. 5.0 ★ (155 Google Reviews). Open Daily 11:00 AM – 9:00 PM. Complete Rate Card & WhatsApp Booking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --outer-bg: #b4b7ba;
+      --sheet-bg: #ffffff;
+      --bar-bg: #ebedf0;
+      --bar-hover: #e2e5e9;
+      --drawer-bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --input-border: #d1d5db;
+      --row-border: #f3f4f6;
+      --ink: #111827;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --wa: #128c4a;
+      --bar-shadow: 0 2px 6px rgba(17, 24, 39, 0.05);
+      --sheet-shadow: 0 18px 50px rgba(0, 0, 0, 0.14);
+      --pill-bg: #ffffff;
+      --pill-border: rgba(0, 0, 0, 0.06);
+      --cta-dark-bg: #111827;
+      --cta-dark-ink: #ffffff;
+      --tab-active-bg: #111827;
+      --tab-active-ink: #ffffff;
+    }
+
+    body.dark {
+      --outer-bg: #090a0c;
+      --sheet-bg: #121418;
+      --bar-bg: #1c2026;
+      --bar-hover: #242931;
+      --drawer-bg: #181b20;
+      --card-bg: #14171c;
+      --input-border: #2b313a;
+      --row-border: #222730;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --line: #2b313a;
+      --bar-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+      --sheet-shadow: 0 18px 50px rgba(0, 0, 0, 0.65);
+      --pill-bg: #1c2026;
+      --pill-border: #2b313a;
+      --cta-dark-bg: #f8fafc;
+      --cta-dark-ink: #0f172a;
+      --tab-active-bg: #f8fafc;
+      --tab-active-ink: #0f172a;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--outer-bg);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--outer-bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    @media (min-width: 681px) {
+      body {
+        padding: 28px 16px 48px;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Centered Crisp Linktree Container */
+    .linktree-sheet {
+      position: relative;
+      width: 100%;
+      max-width: 680px;
+      min-height: 100vh;
+      background-color: var(--sheet-bg);
+      display: flex;
+      flex-direction: column;
+      padding: 16px 18px calc(108px + env(safe-area-inset-bottom, 0px));
+      transition: background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    @media (min-width: 681px) {
+      .linktree-sheet {
+        min-height: calc(100vh - 76px);
+        border-radius: 28px;
+        box-shadow: var(--sheet-shadow);
+        padding: 22px 32px 110px;
+      }
+    }
+
+    /* 1. Top Utility Bar */
+    .utility-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .util-circle-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--pill-bg);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.18s ease, transform 0.15s ease, border-color 0.25s ease, color 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .util-circle-btn:hover, .util-circle-btn:active {
+      background: var(--bar-bg);
+      transform: scale(0.97);
+    }
+
+    body.dark .ha-toggle-btn {
+      border-color: #3b4250;
+      box-shadow: 0 0 0 2px rgba(248, 250, 252, 0.08);
+    }
+
+    .util-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subscribe-pill {
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--pill-bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.18s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .subscribe-pill:hover, .subscribe-pill:active {
+      background: var(--bar-bg);
+    }
+
+    /* 2. Centered Profile Header */
+    .profile-header {
+      text-align: center;
+      padding: 4px 8px 24px;
+    }
+
+    .brand-logo-wrap {
+      width: 158px;
+      margin: 0 auto 10px;
+      background: transparent;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.25s ease;
+    }
+
+    .brand-logo-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .profile-subtitle {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .profile-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .meta-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--bar-bg);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* 3. Stacked Linktree Action Bars */
+    .links-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      width: 100%;
+    }
+
+    .lt-item {
+      width: 100%;
+    }
+
+    .lt-bar {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 62px;
+      padding: 9px 14px;
+      border-radius: 14px;
+      background-color: var(--bar-bg);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      box-shadow: var(--bar-shadow);
+      transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease, border-color 0.25s ease;
+      user-select: none;
+      touch-action: manipulation;
+    }
+
+    .lt-bar:hover {
+      background-color: var(--bar-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(17, 24, 39, 0.08);
+    }
+
+    .lt-bar:active {
+      transform: scale(0.992);
+    }
+
+    .lt-bar.is-open {
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+      background-color: var(--bar-hover);
+    }
+
+    .lt-left-slot {
+      width: 44px;
+      height: 44px;
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lt-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex: none;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .lt-thumb svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .lt-label-wrap {
+      flex: 1;
+      text-align: center;
+      padding: 0 8px;
+      min-width: 0;
+    }
+
+    .lt-label {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .lt-sublabel {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .lt-dots {
+      width: 36px;
+      height: 44px;
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 18px;
+      font-weight: 700;
+      transition: transform 0.22s ease, color 0.18s ease;
+    }
+
+    .lt-bar.is-open .lt-dots {
+      color: var(--ink);
+      transform: rotate(90deg);
+    }
+
+    /* Expandable Panels Directly Under Linktree Bars */
+    .lt-drawer {
+      display: none;
+      background: var(--drawer-bg);
+      border: 1px solid var(--line);
+      border-top: none;
+      border-bottom-left-radius: 14px;
+      border-bottom-right-radius: 14px;
+      padding: 16px;
+    }
+
+    .lt-drawer.open {
+      display: block;
+      animation: fadeSlide 0.2s ease-out;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Search & Category Tabs Inside Ratecard */
+    .rc-search-wrap {
+      position: relative;
+      margin-bottom: 10px;
+    }
+
+    .rc-search {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 38px 10px 38px;
+      border-radius: 12px;
+      border: 1px solid var(--input-border);
+      background: var(--card-bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .rc-search:focus {
+      outline: none;
+      border-color: var(--ink);
+    }
+
+    .rc-search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .rc-clear {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 18px;
+      font-weight: 700;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .rc-clear.show {
+      display: flex;
+    }
+
+    .tab-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      scrollbar-width: none;
+    }
+
+    .tab-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-pill {
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--input-border);
+      background: var(--card-bg);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex: none;
+      transition: all 0.15s ease;
+    }
+
+    .tab-pill.active {
+      background: var(--tab-active-bg);
+      color: var(--tab-active-ink);
+      border-color: var(--tab-active-bg);
+    }
+
+    /* Ratecard Sections & Rows */
+    .rc-section {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+    }
+
+    .rc-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .rc-sec-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 6px;
+    }
+
+    .rc-sub-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 12px 0 4px;
+    }
+
+    .rc-note {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .rc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--row-border);
+    }
+
+    .rc-row:last-child {
+      border-bottom: none;
+    }
+
+    .rc-item-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .rc-item-desc {
+      display: block;
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .rc-item-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+
+    .rc-price {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .book-mini-btn {
+      min-height: 34px;
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--input-border);
+      background: var(--bar-bg);
+      color: var(--ink);
+      font-size: 11.5px;
+      font-weight: 700;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .book-mini-btn:hover, .book-mini-btn:active {
+      background: var(--tab-active-bg);
+      color: var(--tab-active-ink);
+      border-color: var(--tab-active-bg);
+    }
+
+    /* Clean Tables for Root Touch-Up & Density */
+    .clean-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin-top: 6px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .clean-table th {
+      background: var(--bar-bg);
+      color: var(--ink);
+      font-weight: 700;
+      text-align: left;
+      padding: 8px 9px;
+      font-size: 11.5px;
+    }
+
+    .clean-table td {
+      padding: 8px 9px;
+      border-top: 1px solid var(--line);
+    }
+
+    .clean-table td.bold {
+      font-weight: 700;
+    }
+
+    /* Booking Form Inside Drawer */
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .form-row.two {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .f-group label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .f-group input, .f-group select {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--input-border);
+      background: var(--card-bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .f-group input:focus, .f-group select:focus {
+      outline: none;
+      border-color: var(--ink);
+    }
+
+    .wa-cta-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--wa);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(18, 140, 74, 0.24);
+      margin-top: 4px;
+      touch-action: manipulation;
+    }
+
+    .wa-cta-link:active {
+      transform: scale(0.99);
+    }
+
+    .dark-cta-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      background: var(--cta-dark-bg);
+      color: var(--cta-dark-ink);
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-top: 8px;
+      touch-action: manipulation;
+    }
+
+    .selected-banner {
+      display: none;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 9px 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    body.dark .selected-banner {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(52, 211, 153, 0.35);
+      color: #6ee7b7;
+    }
+
+    .selected-banner.show {
+      display: block;
+    }
+
+    /* Lookbook Cards */
+    .look-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 420px) {
+      .look-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .look-card {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .look-banner {
+      height: 104px;
+      padding: 10px;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .look-badge {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    .look-body {
+      padding: 10px 12px 12px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .look-body h4 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .look-body p {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Reviews & Policy Lists */
+    .rev-box {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-bottom: 8px;
+    }
+
+    .rev-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .rev-box p {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .bullet-list {
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .bullet-list strong {
+      color: var(--ink);
+    }
+
+    /* Footer matching Linktree bottom text */
+    .lt-footer {
+      margin-top: auto;
+      padding-top: 32px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .lt-footer a:hover {
+      text-decoration: underline;
+      color: var(--ink);
+    }
+
+    /* Bottom Floating Pill */
+    .floating-bottom-wrap {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px 14px calc(14px + env(safe-area-inset-bottom, 0px));
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.34) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+
+    body.dark .floating-bottom-wrap {
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+
+    .floating-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      border: 1px solid var(--pill-border);
+      transition: transform 0.16s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .floating-pill:active {
+      transform: scale(0.97);
+    }
+
+    .floating-caption {
+      pointer-events: auto;
+      margin-top: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #ffffff;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Toast Notification */
+    .toast-msg {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      z-index: 60;
+      background: #111827;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .is-hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast-msg" role="status" aria-live="polite">Link copied to clipboard!</div>
+
+  <main class="linktree-sheet">
+    <!-- 1. Top Utility Bar -->
+    <div class="utility-bar">
+      <button id="themeToggleBtn" type="button" class="util-circle-btn ha-toggle-btn" onclick="toggleNightMode()" aria-label="Toggle Night Mode" aria-pressed="false" title="Toggle Night Mode">
+        <!-- Exact Interlocking HA Monogram SVG from IMG_4595.JPG_2.jpg -->
+        <svg width="22" height="16" viewBox="48 10 160 106" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M54 14H74V112H54V14Z" fill="currentColor" />
+          <path d="M74 54H122V72H74V54Z" fill="currentColor" />
+          <path d="M114 14H134V46L114 88V14Z" fill="currentColor" />
+          <path d="M156 14L110 112H132L156 60L180 112H202L156 14Z" fill="currentColor" />
+        </svg>
+      </button>
+
+      <div class="util-right">
+        <a class="subscribe-pill" href="https://wa.me/918976025700?text=Hi%20Hair%20Artistry%20(Chandiwali)%2C%20please%20add%20me%20to%20your%20VIP%20Offers%20%26%20Birthday%20Discount%20updates!" target="_blank" rel="noopener noreferrer">
+          <span>Subscribe</span>
+        </a>
+        <button type="button" class="util-circle-btn" onclick="shareProfile()" aria-label="Share Hair Artistry Link" title="Share">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+            <polyline points="16 6 12 2 8 6" />
+            <line x1="12" y1="2" x2="12" y2="15" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 2. Centered Profile Header -->
+    <header class="profile-header">
+      <div class="brand-logo-wrap" aria-label="Hair Artistry Logo">
+        <!-- Exact Uncircled Interlocking HA Monogram + Condensed HAIR ARTISTRY Wordmark SVG -->
+        <svg viewBox="0 0 240 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HA Hair Artistry">
+          <path d="M54 14H74V112H54V14Z" fill="currentColor" />
+          <path d="M74 54H122V72H74V54Z" fill="currentColor" />
+          <path d="M114 14H134V46L114 88V14Z" fill="currentColor" />
+          <path d="M156 14L110 112H132L156 60L180 112H202L156 14Z" fill="currentColor" />
+          <text x="128" y="148" text-anchor="middle" fill="currentColor" font-family="'Oswald', 'Arial Narrow', sans-serif" font-size="25" font-weight="700" letter-spacing="1.8">HAIR ARTISTRY</text>
+        </svg>
+      </div>
+
+      <p class="profile-subtitle">Hair | Beauty | Care</p>
+
+      <div class="profile-meta-row">
+        <span class="meta-tag">Open Daily &bull; 11:00 AM – 9:00 PM</span>
+        <span class="meta-tag">&#9733; 5.0 (155 Reviews)</span>
+      </div>
+    </header>
+
+    <!-- 3. Stacked Linktree Action Bars -->
+    <div class="links-stack">
+
+      <!-- BAR 1: RATECARD -->
+      <div class="lt-item">
+        <button id="bar-ratecard" type="button" class="lt-bar" onclick="toggleSection('drawer-ratecard', 'bar-ratecard')" aria-expanded="false">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Ratecard</span>
+            <span class="lt-sublabel">Complete 17-Page Menu &bull; All Prices Inclusive of Taxes</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-ratecard" class="lt-drawer">
+          <!-- Search Bar -->
+          <div class="rc-search-wrap">
+            <svg class="rc-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
+            <input id="rcSearchInput" class="rc-search" type="search" oninput="filterRatecard()" placeholder="Search haircut, balayage, nanoplastia, facial, rica wax..." aria-label="Search ratecard" />
+            <button id="rcClearBtn" type="button" class="rc-clear" onclick="clearRatecardSearch()" aria-label="Clear search">&times;</button>
+          </div>
+
+          <!-- Horizontal Category Filter Tabs -->
+          <div class="tab-strip" role="tablist" aria-label="Ratecard Categories">
+            <button type="button" class="tab-pill active" data-tab="all" onclick="setRateTab('all', this)">All</button>
+            <button type="button" class="tab-pill" data-tab="male" onclick="setRateTab('male', this)">Male</button>
+            <button type="button" class="tab-pill" data-tab="female" onclick="setRateTab('female', this)">Female Basics</button>
+            <button type="button" class="tab-pill" data-tab="styling" onclick="setRateTab('styling', this)">Styling</button>
+            <button type="button" class="tab-pill" data-tab="spa" onclick="setRateTab('spa', this)">Hair Spa</button>
+            <button type="button" class="tab-pill" data-tab="treatments" onclick="setRateTab('treatments', this)">Botox &amp; Nanoplastia</button>
+            <button type="button" class="tab-pill" data-tab="root" onclick="setRateTab('root', this)">Root Touch-Up</button>
+            <button type="button" class="tab-pill" data-tab="colour" onclick="setRateTab('colour', this)">Hair Color</button>
+            <button type="button" class="tab-pill" data-tab="skin" onclick="setRateTab('skin', this)">Skin &amp; Facial</button>
+            <button type="button" class="tab-pill" data-tab="wax" onclick="setRateTab('wax', this)">Wax &amp; Mani-Pedi</button>
+          </div>
+
+          <p id="rcNoMatch" class="rc-note is-hidden" style="text-align:center; padding:14px 6px; font-weight:600;">
+            No matching service found. Try searching "haircut", "spa", "botox", "facial", or "wax".
+          </p>
+
+          <!-- SECTION: MALE BASICS -->
+          <div class="rc-section" data-cat="male">
+            <div class="rc-sec-title">Male Basics — Haircuts, Grooming &amp; Colour</div>
+            <p class="rc-note">Haircut includes consultation, hair wash, haircut &amp; styling.</p>
+            <div class="rc-row" data-q="male haircut consultation wash styling 300">
+              <div class="rc-item-name">Male Haircut <span class="rc-item-desc">Includes consultation, hair wash, haircut &amp; styling</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹300</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Haircut (₹300)')">Book</button></div>
+            </div>
+            <div class="rc-sub-title">Grooming</div>
+            <div class="rc-row" data-q="shave beard trim grooming 150">
+              <div class="rc-item-name">Shave / Beard Trim</div>
+              <div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Shave / Beard Trim (₹150)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male hairwash grooming 100">
+              <div class="rc-item-name">Hairwash</div>
+              <div class="rc-item-right"><span class="rc-price">₹100</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Hairwash (₹100)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male styling includes hairwash 100">
+              <div class="rc-item-name">Styling (Includes Hairwash)</div>
+              <div class="rc-item-right"><span class="rc-price">₹100</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Styling with Hairwash (₹100)')">Book</button></div>
+            </div>
+            <div class="rc-sub-title">Male Colour &amp; Treatments</div>
+            <div class="rc-row" data-q="male schwarzkopf hair spa 800">
+              <div class="rc-item-name">Schwarzkopf Hair Spa</div>
+              <div class="rc-item-right"><span class="rc-price">₹800 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Schwarzkopf Hair Spa (₹800+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male keratin hair spa anti-dandruff 1000">
+              <div class="rc-item-name">Keratin Hair Spa — (Anti-Dandruff)</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,000 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Keratin Anti-Dandruff Spa (₹1,000+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male global colour with ammonia 1000">
+              <div class="rc-item-name">Male Global Colour — With Ammonia</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,000 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Global Colour With Ammonia (₹1,000+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male global colour ammonia-free ammonia free 1200">
+              <div class="rc-item-name">Male Global Colour — Ammonia-Free</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,200 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Global Colour Ammonia-Free (₹1,200+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male nanoplastia botox treatment 2500">
+              <div class="rc-item-name">Nanoplastia / Botox Treatment</div>
+              <div class="rc-item-right"><span class="rc-price">₹2,500 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Nanoplastia / Botox Treatment (₹2,500+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male highlights 1500">
+              <div class="rc-item-name">Male Highlights</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,500 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Highlights (₹1,500+)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="male head massage 600">
+              <div class="rc-item-name">Head Massage</div>
+              <div class="rc-item-right"><span class="rc-price">₹600 onwards</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Male Head Massage (₹600+)')">Book</button></div>
+            </div>
+          </div>
+
+          <!-- SECTION: FEMALE BASICS -->
+          <div class="rc-section" data-cat="female">
+            <div class="rc-sec-title">Female Basics — Hairwash &amp; Haircuts</div>
+            <div class="rc-sub-title">Hairwash (Includes hair check, shampoo, conditioner &amp; finish blow-dry)</div>
+            <div class="rc-row" data-q="female hairwash hair above below shoulder 300">
+              <div class="rc-item-name">Hair above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹300</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Female Hairwash — Shoulder (₹300)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="female hairwash hair upto back 350">
+              <div class="rc-item-name">Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹350</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Female Hairwash — Upto Back (₹350)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="female hairwash hair below waist 400">
+              <div class="rc-item-name">Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Female Hairwash — Below Waist (₹400)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="add-on shampoo hairwash 250">
+              <div class="rc-item-name">Add-on Shampoo</div>
+              <div class="rc-item-right"><span class="rc-price">₹250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Add-on Shampoo (₹250)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="additional for oiled hair hairwash 150">
+              <div class="rc-item-name">Additional for Oiled Hair</div>
+              <div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Additional for Oiled Hair (₹150)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Haircuts (Includes hairwash, blow-dry &amp; consultation)</div>
+            <div class="rc-row" data-q="female haircut blow dry consultation 500">
+              <div class="rc-item-name">Female Haircut <span class="rc-item-desc">Includes hairwash, blow-dry &amp; consultation</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Female Haircut (₹500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="curly haircut blow dry consultation 500">
+              <div class="rc-item-name">Curly Haircut <span class="rc-item-desc">Includes hairwash, blow-dry &amp; consultation</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Curly Haircut (₹500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="short haircut above shoulder 750">
+              <div class="rc-item-name">Short Haircut (Above Shoulder) <span class="rc-item-desc">Includes hairwash, blow-dry &amp; consultation</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹750</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Short Haircut Above Shoulder (₹750)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="kids haircut under 10 years without blow-dry 350">
+              <div class="rc-item-name">Kids Haircut (Under 10 years) <span class="rc-item-desc">Without Blow-dry</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹350</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Kids Haircut Under 10 yrs (₹350)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="fringe haircut 150">
+              <div class="rc-item-name">Fringe Haircut</div>
+              <div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Fringe Haircut (₹150)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="trim with highlights global 150">
+              <div class="rc-item-name">Trim (with Highlights / Global)</div>
+              <div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Trim with Highlights / Global (₹150)')">Book</button></div>
+            </div>
+          </div>
+
+          <!-- SECTION: STYLING -->
+          <div class="rc-section" data-cat="styling">
+            <div class="rc-sec-title">Styling (Including Hairwash)</div>
+            <div class="rc-sub-title">Blow-Dry</div>
+            <div class="rc-row" data-q="blow-dry blow dry above below shoulder 300">
+              <div class="rc-item-name">Blow-Dry — Hair above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹300</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Blow-Dry — Shoulder (₹300)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="blow-dry blow dry hair upto back 350">
+              <div class="rc-item-name">Blow-Dry — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹350</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Blow-Dry — Upto Back (₹350)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="blow-dry blow dry hair below waist 400">
+              <div class="rc-item-name">Blow-Dry — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Blow-Dry — Below Waist (₹400)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Ironing</div>
+            <div class="rc-row" data-q="ironing hair above below shoulder 500">
+              <div class="rc-item-name">Ironing — Hair above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Ironing — Shoulder (₹500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="ironing hair upto back 650">
+              <div class="rc-item-name">Ironing — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹650</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Ironing — Upto Back (₹650)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="ironing hair below waist 800">
+              <div class="rc-item-name">Ironing — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹800</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Ironing — Below Waist (₹800)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Tongs</div>
+            <div class="rc-row" data-q="tongs curls hair above below shoulder 500">
+              <div class="rc-item-name">Tongs — Hair above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Tongs — Shoulder (₹500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="tongs curls hair upto back 650">
+              <div class="rc-item-name">Tongs — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹650</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Tongs — Upto Back (₹650)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="tongs curls hair below waist 800">
+              <div class="rc-item-name">Tongs — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹800</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Tongs — Below Waist (₹800)')">Book</button></div>
+            </div>
+          </div>
+
+          <!-- SECTION: DE-STRESS SERVICES (HAIR SPA) -->
+          <div class="rc-section" data-cat="spa">
+            <div class="rc-sec-title">De-Stress Services — Hair Spa &amp; Head Massage</div>
+            <div class="rc-sub-title">Korean Hair Spa</div>
+            <p class="rc-note">Includes hair consultation, scalp analysis, hairwash, cream application, 15 min head massage, rinse &amp; blow-dry.</p>
+            <div class="rc-row" data-q="korean hair spa above below shoulder 1000">
+              <div class="rc-item-name">Korean Hair Spa — Above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Korean Hair Spa — Shoulder (₹1,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="korean hair spa upto back 1250">
+              <div class="rc-item-name">Korean Hair Spa — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Korean Hair Spa — Upto Back (₹1,250)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="korean hair spa below waist 1500">
+              <div class="rc-item-name">Korean Hair Spa — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Korean Hair Spa — Below Waist (₹1,500)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Schwarzkopf Hair Spa</div>
+            <p class="rc-note">Includes consultation, scalp analysis, hairwash, ampoule &amp; cream on hair &amp; scalp, head massage, steam, rinse &amp; blow-dry.</p>
+            <div class="rc-row" data-q="schwarzkopf hair spa above below shoulder 1250">
+              <div class="rc-item-name">Schwarzkopf Hair Spa — Above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Schwarzkopf Hair Spa — Shoulder (₹1,250)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="schwarzkopf hair spa upto back 1500">
+              <div class="rc-item-name">Schwarzkopf Hair Spa — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Schwarzkopf Hair Spa — Upto Back (₹1,500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="schwarzkopf hair spa below waist 1750">
+              <div class="rc-item-name">Schwarzkopf Hair Spa — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,750</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Schwarzkopf Hair Spa — Below Waist (₹1,750)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Keratin Hair Spa — Anti-Dandruff</div>
+            <p class="rc-note">Includes consultation, scalp analysis, hairwash, cream application, 15 min head massage, rinse &amp; blow-dry.</p>
+            <div class="rc-row" data-q="keratin hair spa anti-dandruff above below shoulder 1500">
+              <div class="rc-item-name">Keratin Anti-Dandruff Spa — Above &amp; below shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Keratin Anti-Dandruff Spa — Shoulder (₹1,500)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="keratin hair spa anti-dandruff upto back 1750">
+              <div class="rc-item-name">Keratin Anti-Dandruff Spa — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,750</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Keratin Anti-Dandruff Spa — Upto Back (₹1,750)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="keratin hair spa anti-dandruff below waist 2000">
+              <div class="rc-item-name">Keratin Anti-Dandruff Spa — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹2,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Keratin Anti-Dandruff Spa — Below Waist (₹2,000)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Head Massage (Includes oil application, 20 min massage &amp; steam)</div>
+            <div class="rc-row" data-q="only head massage 600">
+              <div class="rc-item-name">Only Head Massage</div>
+              <div class="rc-item-right"><span class="rc-price">₹600</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Only Head Massage (₹600)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="head massage with hairwash 1000">
+              <div class="rc-item-name">Head Massage with Hairwash</div>
+              <div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Head Massage with Hairwash (₹1,000)')">Book</button></div>
+            </div>
+          </div>
+
+          <!-- SECTION: TREATMENTS (BOTOX & NANOPLASTIA) -->
+          <div class="rc-section" data-cat="treatments">
+            <div class="rc-sec-title">Treatments — Botox &amp; Floractive Nanoplastia (100% Formaldehyde Free)</div>
+            <div class="rc-sub-title">Botox (100% Formaldehyde Free)</div>
+            <div class="rc-row" data-q="botox below above shoulder 6000">
+              <div class="rc-item-name">Botox — Hair below &amp; above shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹6,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Botox — Shoulder (₹6,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="botox hair upto back 7000">
+              <div class="rc-item-name">Botox — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹7,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Botox — Upto Back (₹7,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="botox hair below waist 8000">
+              <div class="rc-item-name">Botox — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹8,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Botox — Below Waist (₹8,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="botox fringe 2500">
+              <div class="rc-item-name">Botox — Fringe</div>
+              <div class="rc-item-right"><span class="rc-price">₹2,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Botox — Fringe (₹2,500)')">Book</button></div>
+            </div>
+
+            <div class="rc-sub-title">Floractive Professional Nanoplastia (100% Formaldehyde Free)</div>
+            <div class="rc-row" data-q="floractive professional nanoplastia below above shoulder 7000">
+              <div class="rc-item-name">Nanoplastia — Hair below &amp; above shoulder</div>
+              <div class="rc-item-right"><span class="rc-price">₹7,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Floractive Nanoplastia — Shoulder (₹7,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="floractive nanoplastia hair upto back 8000">
+              <div class="rc-item-name">Nanoplastia — Hair upto back</div>
+              <div class="rc-item-right"><span class="rc-price">₹8,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Floractive Nanoplastia — Upto Back (₹8,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="floractive nanoplastia hair below waist 9000">
+              <div class="rc-item-name">Nanoplastia — Hair below waist</div>
+              <div class="rc-item-right"><span class="rc-price">₹9,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Floractive Nanoplastia — Below Waist (₹9,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="floractive nanoplastia fringe 3000">
+              <div class="rc-item-name">Nanoplastia — Fringe</div>
+              <div class="rc-item-right"><span class="rc-price">₹3,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Floractive Nanoplastia — Fringe (₹3,000)')">Book</button></div>
+            </div>
+            <div class="rc-row" data-q="density charge per 50 ml nanoplastia botox 1000">
+              <div class="rc-item-name">Density Charge — per 50 ml <span class="rc-item-desc">Consumption guide: Neck 60ml | Below shoulder 75ml | Upto back 90ml | Below waist 105ml</span></div>
+              <div class="rc-item-right"><span class="rc-price">₹1,000 / 50ml</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Nanoplastia / Botox Consultation')">Book</button></div>
+            </div>
+          </div>
+
+          <!-- SECTION: SCHWARZKOPF ROOT TOUCH-UP TABLE -->
+          <div class="rc-section" data-cat="root">
+            <div class="rc-sec-title">Hair Colour — Schwarzkopf Root Touch-Up</div>
+            <table class="clean-table">
+              <thead>
+                <tr>
+                  <th>Regrowth</th>
+                  <th>Igora Royal</th>
+                  <th>Zero Ammonia</th>
+                  <th>Select</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-q="root touch-up upto 1 inch igora royal 1000 zero amm 1250">
+                  <td>Upto 1 inch</td>
+                  <td class="bold">₹1,000</td>
+                  <td class="bold">₹1,250</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 1 inch')">Book</button></td>
+                </tr>
+                <tr data-q="root touch-up upto 2 inches igora royal 1500 zero amm 1750">
+                  <td>Upto 2 inches</td>
+                  <td class="bold">₹1,500</td>
+                  <td class="bold">₹1,750</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 2 inches')">Book</button></td>
+                </tr>
+                <tr data-q="root touch-up upto 3 inches igora royal 2000 zero amm 2250">
+                  <td>Upto 3 inches</td>
+                  <td class="bold">₹2,000</td>
+                  <td class="bold">₹2,250</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 3 inches')">Book</button></td>
+                </tr>
+                <tr data-q="root touch-up upto 4 inches igora royal 2500 zero amm 2750">
+                  <td>Upto 4 inches</td>
+                  <td class="bold">₹2,500</td>
+                  <td class="bold">₹2,750</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 4 inches')">Book</button></td>
+                </tr>
+                <tr data-q="root touch-up upto 5 inches igora royal 3000 zero amm 3250">
+                  <td>Upto 5 inches</td>
+                  <td class="bold">₹3,000</td>
+                  <td class="bold">₹3,250</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 5 inches')">Book</button></td>
+                </tr>
+                <tr data-q="root touch-up upto 6 inches igora royal 3500 zero amm 3750">
+                  <td>Upto 6 inches</td>
+                  <td class="bold">₹3,500</td>
+                  <td class="bold">₹3,750</td>
+                  <td><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Root Touch-Up Upto 6 inches')">Book</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- SECTION: GLOBAL & CREATIVE COLOUR + DENSITY TABLE -->
+          <div class="rc-section" data-cat="colour">
+            <div class="rc-sec-title">Hair Color (Global, Balayage, Highlights &amp; Vivid)</div>
+            <div class="rc-sub-title">Zero Ammonia — Global Colour</div>
+            <div class="rc-row" data-q="zero ammonia global colour above below shoulder 4000"><div class="rc-item-name">Zero Ammonia Global — Above &amp; below shoulder</div><div class="rc-item-right"><span class="rc-price">₹4,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Zero Ammonia Global — Shoulder (₹4,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="zero ammonia global colour upto back 4500"><div class="rc-item-name">Zero Ammonia Global — Hair upto back</div><div class="rc-item-right"><span class="rc-price">₹4,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Zero Ammonia Global — Upto Back (₹4,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="zero ammonia global colour below waist 5000"><div class="rc-item-name">Zero Ammonia Global — Hair below waist</div><div class="rc-item-right"><span class="rc-price">₹5,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Zero Ammonia Global — Below Waist (₹5,000)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Igora Royal — Global Colour</div>
+            <div class="rc-row" data-q="igora royal global colour above below shoulder 3500"><div class="rc-item-name">Igora Royal Global — Above &amp; below shoulder</div><div class="rc-item-right"><span class="rc-price">₹3,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Igora Royal Global — Shoulder (₹3,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="igora royal global colour upto back 4500"><div class="rc-item-name">Igora Royal Global — Hair upto back</div><div class="rc-item-right"><span class="rc-price">₹4,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Igora Royal Global — Upto Back (₹4,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="igora royal global colour below waist 5500"><div class="rc-item-name">Igora Royal Global — Hair below waist</div><div class="rc-item-right"><span class="rc-price">₹5,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Igora Royal Global — Below Waist (₹5,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="density charge per tube global hair color highlights 500"><div class="rc-item-name">Density Charge per tube</div><div class="rc-item-right"><span class="rc-price">₹500 / tube</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Global Hair Colour Consultation')">Book</button></div></div>
+
+            <div class="rc-sub-title">Highlights (Classic / Foilage / Balayage / Teasylights / Babylights)</div>
+            <div class="rc-row" data-q="highlights classic foilage balayage teasylights babylights above below shoulder 4500"><div class="rc-item-name">Highlights / Balayage — Above &amp; below shoulder</div><div class="rc-item-right"><span class="rc-price">₹4,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Highlights / Balayage — Shoulder (₹4,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="highlights classic foilage balayage upto back 5500"><div class="rc-item-name">Highlights / Balayage — Hair upto back</div><div class="rc-item-right"><span class="rc-price">₹5,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Highlights / Balayage — Upto Back (₹5,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="highlights classic foilage balayage below waist 6500"><div class="rc-item-name">Highlights / Balayage — Hair below waist</div><div class="rc-item-right"><span class="rc-price">₹6,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Highlights / Balayage — Below Waist (₹6,500)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Global + Highlights &amp; Vivid / Cool Colour</div>
+            <div class="rc-row" data-q="global highlights above below shoulder 8000"><div class="rc-item-name">Global + Highlights — Above &amp; below shoulder</div><div class="rc-item-right"><span class="rc-price">₹8,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Global + Highlights — Shoulder (₹8,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="global highlights upto back 10000"><div class="rc-item-name">Global + Highlights — Hair upto back</div><div class="rc-item-right"><span class="rc-price">₹10,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Global + Highlights — Upto Back (₹10,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="global highlights below waist 12000"><div class="rc-item-name">Global + Highlights — Hair below waist</div><div class="rc-item-right"><span class="rc-price">₹12,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Global + Highlights — Below Waist (₹12,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="vivid cool colour above below shoulder 8000"><div class="rc-item-name">Vivid &amp; Cool Colour — Above &amp; below shoulder</div><div class="rc-item-right"><span class="rc-price">₹8,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Vivid & Cool Colour — Shoulder (₹8,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="vivid cool colour upto back 10000"><div class="rc-item-name">Vivid &amp; Cool Colour — Hair upto back</div><div class="rc-item-right"><span class="rc-price">₹10,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Vivid & Cool Colour — Upto Back (₹10,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="vivid cool colour below waist 12000"><div class="rc-item-name">Vivid &amp; Cool Colour — Hair below waist</div><div class="rc-item-right"><span class="rc-price">₹12,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Vivid & Cool Colour — Below Waist (₹12,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="colour chunk 1000"><div class="rc-item-name">Colour Chunk</div><div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Colour Chunk (₹1,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="vivid colour chunk 1500"><div class="rc-item-name">Vivid Colour Chunk</div><div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Vivid Colour Chunk (₹1,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="money piece 3000"><div class="rc-item-name">Money Piece</div><div class="rc-item-right"><span class="rc-price">₹3,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Money Piece (₹3,000)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Density Charges — Consumption Level Guide</div>
+            <table class="clean-table">
+              <thead>
+                <tr>
+                  <th>Hair Length</th>
+                  <th>Nanoplastia / Botox (₹1,000/50ml)</th>
+                  <th>Global / Highlights (₹500/tube)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-q="density consumption upto neck 60 ml 2 tubes"><td>Hair upto neck</td><td class="bold">60 ml</td><td class="bold">2 tubes</td></tr>
+                <tr data-q="density consumption below shoulder 75 ml 3 tubes"><td>Hair below shoulder</td><td class="bold">75 ml</td><td class="bold">3 tubes</td></tr>
+                <tr data-q="density consumption upto back 90 ml 4 tubes"><td>Hair upto back</td><td class="bold">90 ml</td><td class="bold">4 tubes</td></tr>
+                <tr data-q="density consumption below waist 105 ml 5 tubes"><td>Hair below waist</td><td class="bold">105 ml</td><td class="bold">5 tubes</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- SECTION: SKIN, THREADING, FACIAL, BLEACH & DE-TAN -->
+          <div class="rc-section" data-cat="skin">
+            <div class="rc-sec-title">Threading, Facials, Bleach &amp; De-Tan</div>
+            <div class="rc-sub-title">Threading</div>
+            <div class="rc-row" data-q="eyebrow threading 50"><div class="rc-item-name">Eyebrow</div><div class="rc-item-right"><span class="rc-price">₹50</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Eyebrow Threading (₹50)')">Book</button></div></div>
+            <div class="rc-row" data-q="forehead threading 20"><div class="rc-item-name">Forehead</div><div class="rc-item-right"><span class="rc-price">₹20</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Forehead Threading (₹20)')">Book</button></div></div>
+            <div class="rc-row" data-q="upperlips threading 20"><div class="rc-item-name">Upperlips</div><div class="rc-item-right"><span class="rc-price">₹20</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Upperlips Threading (₹20)')">Book</button></div></div>
+            <div class="rc-row" data-q="chin threading 20"><div class="rc-item-name">Chin</div><div class="rc-item-right"><span class="rc-price">₹20</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Chin Threading (₹20)')">Book</button></div></div>
+            <div class="rc-row" data-q="side locks threading 50"><div class="rc-item-name">Side Locks</div><div class="rc-item-right"><span class="rc-price">₹50</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Side Locks Threading (₹50)')">Book</button></div></div>
+            <div class="rc-row" data-q="full face threading 150"><div class="rc-item-name">Full Face</div><div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Full Face Threading (₹150)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Facials &amp; Clean-Up</div>
+            <div class="rc-row" data-q="fruit clean-up 400"><div class="rc-item-name">Fruit Clean-up</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Fruit Clean-up (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="fruit facial 600"><div class="rc-item-name">Fruit Facial</div><div class="rc-item-right"><span class="rc-price">₹600</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Fruit Facial (₹600)')">Book</button></div></div>
+            <div class="rc-row" data-q="lotus gold facial 750"><div class="rc-item-name">Lotus Gold Facial</div><div class="rc-item-right"><span class="rc-price">₹750</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Lotus Gold Facial (₹750)')">Book</button></div></div>
+            <div class="rc-row" data-q="specifix facial 1000"><div class="rc-item-name">Specifix Facial</div><div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Specifix Facial (₹1,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="aroma facial 1000"><div class="rc-item-name">Aroma Facial</div><div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Aroma Facial (₹1,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="wine facial 1250"><div class="rc-item-name">Wine Facial</div><div class="rc-item-right"><span class="rc-price">₹1,250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Wine Facial (₹1,250)')">Book</button></div></div>
+            <div class="rc-row" data-q="vlcc pigmentation facial 1250"><div class="rc-item-name">VLCC Pigmentation Facial</div><div class="rc-item-right"><span class="rc-price">₹1,250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('VLCC Pigmentation Facial (₹1,250)')">Book</button></div></div>
+            <div class="rc-row" data-q="anti-aging facial 1250"><div class="rc-item-name">Anti-Aging Facial</div><div class="rc-item-right"><span class="rc-price">₹1,250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Anti-Aging Facial (₹1,250)')">Book</button></div></div>
+            <div class="rc-row" data-q="flaura facial 1500"><div class="rc-item-name">Flaura Facial</div><div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Flaura Facial (₹1,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="n+ facial 1500"><div class="rc-item-name">N+ Facial</div><div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('N+ Facial (₹1,500)')">Book</button></div></div>
+            <div class="rc-row" data-q="korean facial 2000"><div class="rc-item-name">Korean Facial</div><div class="rc-item-right"><span class="rc-price">₹2,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Korean Facial (₹2,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="o3+ shine glow facial 2000"><div class="rc-item-name">O3+ Shine Glow Facial</div><div class="rc-item-right"><span class="rc-price">₹2,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('O3+ Shine Glow Facial (₹2,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="o3+ bridal facial 3000"><div class="rc-item-name">O3+ Bridal Facial</div><div class="rc-item-right"><span class="rc-price">₹3,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('O3+ Bridal Facial (₹3,000)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Bleach &amp; De-Tan</div>
+            <div class="rc-row" data-q="vlcc bleach 200"><div class="rc-item-name">VLCC Bleach</div><div class="rc-item-right"><span class="rc-price">₹200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('VLCC Bleach (₹200)')">Book</button></div></div>
+            <div class="rc-row" data-q="oxy bleach 200"><div class="rc-item-name">OXY Bleach</div><div class="rc-item-right"><span class="rc-price">₹200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('OXY Bleach (₹200)')">Book</button></div></div>
+            <div class="rc-row" data-q="body bleach 2000"><div class="rc-item-name">Body Bleach</div><div class="rc-item-right"><span class="rc-price">₹2,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Body Bleach (₹2,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="oxy detan 200"><div class="rc-item-name">OXY Detan</div><div class="rc-item-right"><span class="rc-price">₹200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('OXY Detan (₹200)')">Book</button></div></div>
+            <div class="rc-row" data-q="specifix detan 200"><div class="rc-item-name">Specifix Detan</div><div class="rc-item-right"><span class="rc-price">₹200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Specifix Detan (₹200)')">Book</button></div></div>
+            <div class="rc-row" data-q="raaga detan 250"><div class="rc-item-name">Raaga Detan</div><div class="rc-item-right"><span class="rc-price">₹250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Raaga Detan (₹250)')">Book</button></div></div>
+            <div class="rc-row" data-q="body detan 2200"><div class="rc-item-name">Body Detan</div><div class="rc-item-right"><span class="rc-price">₹2,200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Body Detan (₹2,200)')">Book</button></div></div>
+          </div>
+
+          <!-- SECTION: MANICURE / PEDICURE & WAXING -->
+          <div class="rc-section" data-cat="wax">
+            <div class="rc-sec-title">Manicure / Pedicure &amp; Waxing</div>
+            <div class="rc-sub-title">Manicure / Pedicure</div>
+            <div class="rc-row" data-q="classic manicure 500"><div class="rc-item-name">Classic Manicure</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Classic Manicure (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="classic pedicure 800"><div class="rc-item-name">Classic Pedicure</div><div class="rc-item-right"><span class="rc-price">₹800</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Classic Pedicure (₹800)')">Book</button></div></div>
+            <div class="rc-row" data-q="advance manicure 800"><div class="rc-item-name">Advance Manicure</div><div class="rc-item-right"><span class="rc-price">₹800</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Advance Manicure (₹800)')">Book</button></div></div>
+            <div class="rc-row" data-q="advance pedicure 1100"><div class="rc-item-name">Advance Pedicure</div><div class="rc-item-right"><span class="rc-price">₹1,100</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Advance Pedicure (₹1,100)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Honey Wax</div>
+            <div class="rc-row" data-q="honey wax underarms 100"><div class="rc-item-name">Honey Wax — Underarms</div><div class="rc-item-right"><span class="rc-price">₹100</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Underarms (₹100)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax half arms 200"><div class="rc-item-name">Honey Wax — Half Arms</div><div class="rc-item-right"><span class="rc-price">₹200</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Half Arms (₹200)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax half legs 250"><div class="rc-item-name">Honey Wax — Half Legs</div><div class="rc-item-right"><span class="rc-price">₹250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Half Legs (₹250)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax full arms underarms 300"><div class="rc-item-name">Honey Wax — Full Arms &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹300</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Full Arms & Underarms (₹300)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax full legs 400"><div class="rc-item-name">Honey Wax — Full Legs</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Full Legs (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax back wax 400"><div class="rc-item-name">Honey Wax — Back Wax</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Back Wax (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax stomach wax 400"><div class="rc-item-name">Honey Wax — Stomach Wax</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Stomach Wax (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax full arms legs underarms 700"><div class="rc-item-name">Honey Wax — Full Arms, Legs &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹700</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Full Arms, Legs & Underarms (₹700)')">Book</button></div></div>
+            <div class="rc-row" data-q="honey wax full body wax 1500"><div class="rc-item-name">Honey Wax — Full Body Wax</div><div class="rc-item-right"><span class="rc-price">₹1,500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Honey Wax — Full Body (₹1,500)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Rica Wax (White Chocolate)</div>
+            <div class="rc-row" data-q="rica peel off underarms wax 150"><div class="rc-item-name">Rica Peel-off Underarms</div><div class="rc-item-right"><span class="rc-price">₹150</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Peel-off Underarms (₹150)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax half arms 300"><div class="rc-item-name">Rica Wax — Half Arms</div><div class="rc-item-right"><span class="rc-price">₹300</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Half Arms (₹300)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax half legs 400"><div class="rc-item-name">Rica Wax — Half Legs</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Half Legs (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax full arms underarms 500"><div class="rc-item-name">Rica Wax — Full Arms &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Full Arms & Underarms (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax full legs 600"><div class="rc-item-name">Rica Wax — Full Legs</div><div class="rc-item-right"><span class="rc-price">₹600</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Full Legs (₹600)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax back wax 500"><div class="rc-item-name">Rica Wax — Back Wax</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Back Wax (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax stomach wax 500"><div class="rc-item-name">Rica Wax — Stomach Wax</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Stomach Wax (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate wax full arms legs underarms 1000"><div class="rc-item-name">Rica Wax — Full Arms, Legs &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹1,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Full Arms, Legs & Underarms (₹1,000)')">Book</button></div></div>
+            <div class="rc-row" data-q="rica white chocolate full body wax 2000"><div class="rc-item-name">Rica Wax — Full Body Wax</div><div class="rc-item-right"><span class="rc-price">₹2,000</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Rica Wax — Full Body (₹2,000)')">Book</button></div></div>
+
+            <div class="rc-sub-title">Roll-On Wax</div>
+            <div class="rc-row" data-q="roll on wax half arms 250"><div class="rc-item-name">Roll-On Wax — Half Arms</div><div class="rc-item-right"><span class="rc-price">₹250</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Half Arms (₹250)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax half legs 400"><div class="rc-item-name">Roll-On Wax — Half Legs</div><div class="rc-item-right"><span class="rc-price">₹400</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Half Legs (₹400)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax full arms underarms 500"><div class="rc-item-name">Roll-On Wax — Full Arms &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Full Arms & Underarms (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax full legs 500"><div class="rc-item-name">Roll-On Wax — Full Legs</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Full Legs (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax back wax 500"><div class="rc-item-name">Roll-On Wax — Back Wax</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Back Wax (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax stomach wax 500"><div class="rc-item-name">Roll-On Wax — Stomach Wax</div><div class="rc-item-right"><span class="rc-price">₹500</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Stomach Wax (₹500)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax full arms legs underarms 900"><div class="rc-item-name">Roll-On Wax — Full Arms, Legs &amp; Underarms</div><div class="rc-item-right"><span class="rc-price">₹900</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Full Arms, Legs & Underarms (₹900)')">Book</button></div></div>
+            <div class="rc-row" data-q="roll on wax full body wax 1800"><div class="rc-item-name">Roll-On Wax — Full Body Wax</div><div class="rc-item-right"><span class="rc-price">₹1,800</span><button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Roll-On Wax — Full Body (₹1,800)')">Book</button></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAR 2: BOOK APPOINTMENT AT CHANDIWALI (With Salon Chair Thumbnail on Left) -->
+      <div class="lt-item">
+        <button id="bar-booking" type="button" class="lt-bar" onclick="toggleSection('drawer-booking', 'bar-booking')" aria-expanded="false">
+          <span class="lt-thumb" aria-hidden="true">
+            <!-- Bespoke Salon Styling Chair & Mirror Studio Thumbnail SVG -->
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" fill="#1f242d" />
+              <rect x="14" y="8" width="36" height="28" rx="6" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" />
+              <line x1="20" y1="14" x2="28" y2="26" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+              <rect x="20" y="34" width="24" height="10" rx="3" fill="#111827" />
+              <rect x="16" y="42" width="32" height="6" rx="3" fill="#374151" />
+              <rect x="29" y="48" width="6" height="8" fill="#9ca3af" />
+              <rect x="20" y="55" width="24" height="3" rx="1.5" fill="#d1d5db" />
+            </svg>
+          </span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Book Appointment at Chandiwali</span>
+            <span class="lt-sublabel">11:00 AM – 9:00 PM &bull; Instant WhatsApp Confirmation</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-booking" class="lt-drawer">
+          <div id="selectedBanner" class="selected-banner"></div>
+
+          <div class="form-row two">
+            <div class="f-group">
+              <label for="bkName">Your Name</label>
+              <input id="bkName" type="text" oninput="syncWhatsAppUrl()" placeholder="Enter your name" autocomplete="name" />
+            </div>
+            <div class="f-group">
+              <label for="bkPhone">Phone Number</label>
+              <input id="bkPhone" type="tel" oninput="syncWhatsAppUrl()" placeholder="+91 98XXX XXXXX" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="f-group">
+              <label for="bkService">Service / Package</label>
+              <select id="bkService" onchange="syncWhatsAppUrl()">
+                <option value="Complimentary Hair Consultation">Complimentary Hair Consultation (Free)</option>
+                <option value="Male Haircut (₹300)">Male Haircut (₹300)</option>
+                <option value="Female Haircut (₹500)">Female Haircut (₹500)</option>
+                <option value="Curly Haircut (₹500)">Curly Haircut (₹500)</option>
+                <option value="Blow-Dry Styling (₹300+)">Blow-Dry Styling (₹300+)</option>
+                <option value="Korean / Schwarzkopf / Keratin Hair Spa">Korean / Schwarzkopf / Keratin Hair Spa</option>
+                <option value="Botox Treatment (₹6,000+)">Botox Treatment (₹6,000+)</option>
+                <option value="Floractive Nanoplastia (₹7,000+)">Floractive Nanoplastia (₹7,000+)</option>
+                <option value="Schwarzkopf Root Touch-Up / Global Colour">Schwarzkopf Root Touch-Up / Global Colour</option>
+                <option value="Highlights / Balayage (₹4,500+)">Highlights / Balayage (₹4,500+)</option>
+                <option value="Facial, Threading, Waxing or Mani-Pedi">Facial, Threading, Waxing or Mani-Pedi</option>
+                <option value="Value Added Package">Value Added Package</option>
+                <option value="Birthday Month Flat 10% Discount">Birthday Month Flat 10% Discount</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row two">
+            <div class="f-group">
+              <label for="bkDate">Preferred Date</label>
+              <input id="bkDate" type="date" onchange="syncWhatsAppUrl()" />
+            </div>
+            <div class="f-group">
+              <label for="bkTime">Preferred Time (11:00 AM – 9:00 PM)</label>
+              <select id="bkTime" onchange="syncWhatsAppUrl()">
+                <option value="Anytime (11:00 AM – 9:00 PM)">Anytime (11:00 AM – 9:00 PM)</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="11:30 AM">11:30 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="12:30 PM">12:30 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="1:30 PM">1:30 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="2:30 PM">2:30 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="3:30 PM">3:30 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="4:30 PM">4:30 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="5:30 PM">5:30 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="6:30 PM">6:30 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="7:30 PM">7:30 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="8:30 PM">8:30 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <a id="waSubmitAnchor" class="wa-cta-link" href="https://wa.me/918976025700?text=Hi%20Hair%20Artistry%20(Chandiwali)%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+            <span>Send Request on WhatsApp</span>
+          </a>
+
+          <a class="dark-cta-link" href="tel:+918976025700">
+            <span>Or Call Directly: +91 89760 25700</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- BAR 3: YEAR ROUND DISCOUNTS & PACKAGES -->
+      <div class="lt-item">
+        <button id="bar-discounts" type="button" class="lt-bar" onclick="toggleSection('drawer-discounts', 'bar-discounts')" aria-expanded="false">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Year Round Discounts &amp; Packages</span>
+            <span class="lt-sublabel">Value Added Packages &amp; Birthday Month Flat 10% Off</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-discounts" class="lt-drawer">
+          <div class="rc-section">
+            <div class="rc-sec-title">Value Added Packages (Shareable With Friends &amp; Family)</div>
+            <div class="rc-row">
+              <div class="rc-item-name">Pay ₹12,000 &rarr; Get Services Worth ₹13,000 <span class="rc-item-desc">Validity: 1 Month &bull; Inclusive of taxes</span></div>
+              <button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Value Added Package: Pay ₹12,000 (Get ₹13,000)')">Claim</button>
+            </div>
+            <div class="rc-row">
+              <div class="rc-item-name">Pay ₹20,000 &rarr; Get Services Worth ₹22,000 <span class="rc-item-desc">Validity: 3 Months &bull; Inclusive of taxes</span></div>
+              <button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Value Added Package: Pay ₹20,000 (Get ₹22,000)')">Claim</button>
+            </div>
+            <div class="rc-row">
+              <div class="rc-item-name">Pay ₹32,000 &rarr; Get Services Worth ₹35,000 <span class="rc-item-desc">Validity: 6 Months &bull; Inclusive of taxes</span></div>
+              <button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Value Added Package: Pay ₹32,000 (Get ₹35,000)')">Claim</button>
+            </div>
+            <div class="rc-row">
+              <div class="rc-item-name">Pay ₹50,000 &rarr; Get Services Worth ₹57,500 <span class="rc-item-desc">Validity: 12 Months &bull; Inclusive of taxes</span></div>
+              <button type="button" class="book-mini-btn" onclick="selectServiceAndBook('Value Added Package: Pay ₹50,000 (Get ₹57,500)')">Claim</button>
+            </div>
+            <ul class="bullet-list">
+              <li>Packages are inclusive of all taxes and can be shared with friends &amp; family.</li>
+              <li>Cannot be clubbed with any other voucher, discount, or ongoing offer; not valid for product purchases.</li>
+            </ul>
+          </div>
+
+          <div class="rc-section">
+            <div class="rc-sec-title">Birthday Discount &mdash; Flat 10% Off Entire Bill</div>
+            <p class="rc-note">Enjoy a flat 10% discount on your entire bill amount once in your birthday month (valid on male &amp; female services).</p>
+            <ul class="bullet-list">
+              <li>Valid physical photo ID or DigiLocker copy required in person (photos of ID on phone are not valid).</li>
+              <li>Valid on all services on any one bill during your birthday month. Cannot be clubbed with other offers, packages, or vouchers.</li>
+            </ul>
+            <button type="button" class="dark-cta-link" style="border:none;" onclick="selectServiceAndBook('Birthday Month Flat 10% Discount')">Book Birthday Visit &rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAR 4: GOOGLE REVIEWS -->
+      <div class="lt-item">
+        <button id="bar-reviews" type="button" class="lt-bar" onclick="toggleSection('drawer-reviews', 'bar-reviews')" aria-expanded="false">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Google Reviews &mdash; 5.0 &#9733; (155 Reviews)</span>
+            <span class="lt-sublabel">Rated 5.0 out of 5 by our clients in Chandiwali</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-reviews" class="lt-drawer">
+          <div class="rev-box">
+            <div class="rev-head"><span>Priya S. &bull; Chandiwali</span><span style="color:#f59e0b;">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+            <p>“Super honest consultation! They explained exact density usage before starting my balayage and the finish looks effortless.”</p>
+          </div>
+          <div class="rev-box">
+            <div class="rev-head"><span>Rohan M. &bull; Sangharsh Nagar</span><span style="color:#f59e0b;">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+            <p>“Best unisex salon in Chandiwali. Clean studio, complimentary coffee &amp; snacks, and top-notch precision haircut.”</p>
+          </div>
+          <a class="dark-cta-link" href="https://maps.app.goo.gl/uS5aMPBLpzk1PSXX7" target="_blank" rel="noopener noreferrer">
+            <span>Read All 155 Reviews / Share Experience on Google &nearr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- BAR 5: COLOURS & HAIRCUTS LOOKBOOK -->
+      <div class="lt-item">
+        <button id="bar-lookbook" type="button" class="lt-bar" onclick="toggleSection('drawer-lookbook', 'bar-lookbook')" aria-expanded="false">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Colours &amp; Haircuts Lookbook</span>
+            <span class="lt-sublabel">Balayage, Precision Cuts &amp; Floractive Gloss</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-lookbook" class="lt-drawer">
+          <div class="tab-strip" role="tablist">
+            <button type="button" class="tab-pill active" onclick="filterLookbook('all', this)">All</button>
+            <button type="button" class="tab-pill" onclick="filterLookbook('colours', this)">Colours</button>
+            <button type="button" class="tab-pill" onclick="filterLookbook('haircuts', this)">Haircuts</button>
+            <button type="button" class="tab-pill" onclick="filterLookbook('treatments', this)">Treatments</button>
+          </div>
+
+          <div class="look-grid">
+            <div class="look-card" data-look="colours">
+              <div class="look-banner" style="background:linear-gradient(135deg,#291d14 0%,#7c502b 55%,#d8b279 100%);">
+                <span class="look-badge">Balayage &bull; ₹4,500+</span>
+              </div>
+              <div class="look-body">
+                <div>
+                  <h4>Sunlit Caramel Balayage</h4>
+                  <p>Hand-painted ribbons with soft root melt.</p>
+                </div>
+                <button type="button" class="book-mini-btn" style="width:100%;" onclick="selectServiceAndBook('Highlights / Balayage — Shoulder (₹4,500)')">Book This Look</button>
+              </div>
+            </div>
+
+            <div class="look-card" data-look="haircuts">
+              <div class="look-banner" style="background:linear-gradient(135deg,#18181b 0%,#4b5563 60%,#9ca3af 100%);">
+                <span class="look-badge">Female Cut &bull; ₹500</span>
+              </div>
+              <div class="look-body">
+                <div>
+                  <h4>Soft Layers &amp; Blowout</h4>
+                  <p>Includes wash, consultation &amp; bouncy finish.</p>
+                </div>
+                <button type="button" class="book-mini-btn" style="width:100%;" onclick="selectServiceAndBook('Female Haircut (₹500)')">Book This Look</button>
+              </div>
+            </div>
+
+            <div class="look-card" data-look="treatments">
+              <div class="look-banner" style="background:linear-gradient(135deg,#261e18 0%,#634b35 55%,#c7a87e 100%);">
+                <span class="look-badge">Nanoplastia &bull; ₹7,000+</span>
+              </div>
+              <div class="look-body">
+                <div>
+                  <h4>Floractive Mirror Gloss</h4>
+                  <p>100% formaldehyde-free frizz elimination.</p>
+                </div>
+                <button type="button" class="book-mini-btn" style="width:100%;" onclick="selectServiceAndBook('Floractive Nanoplastia — Shoulder (₹7,000)')">Book This Look</button>
+              </div>
+            </div>
+
+            <div class="look-card" data-look="haircuts">
+              <div class="look-banner" style="background:linear-gradient(135deg,#111827 0%,#374151 65%,#6b7280 100%);">
+                <span class="look-badge">Male Cut &bull; ₹300</span>
+              </div>
+              <div class="look-body">
+                <div>
+                  <h4>Precision Crop &amp; Beard</h4>
+                  <p>Includes consultation, wash &amp; styling.</p>
+                </div>
+                <button type="button" class="book-mini-btn" style="width:100%;" onclick="selectServiceAndBook('Male Haircut (₹300)')">Book This Look</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAR 6: CHANDIWALI - GOOGLE MAP DIRECTIONS (With Map Thumbnail on Left) -->
+      <div class="lt-item">
+        <a class="lt-bar" href="https://maps.app.goo.gl/uS5aMPBLpzk1PSXX7" target="_blank" rel="noopener noreferrer">
+          <span class="lt-thumb" aria-hidden="true">
+            <!-- Crisp Google Maps Style Street Grid & Red Pin Thumbnail SVG -->
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" fill="#e8eaed" />
+              <path d="M0 18 L64 46 M18 0 L46 64" stroke="#ffffff" stroke-width="6" />
+              <path d="M0 48 L64 20" stroke="#fcd34d" stroke-width="4" />
+              <rect x="6" y="6" width="16" height="14" rx="3" fill="#bbf7d0" />
+              <rect x="42" y="42" width="16" height="16" rx="3" fill="#bfdbfe" />
+              <path d="M32 14C25.9 14 21 18.9 21 25C21 33.2 32 46 32 46C32 46 43 33.2 43 25C43 18.9 38.1 14 32 14Z" fill="#ea4335" />
+              <circle cx="32" cy="25" r="4.2" fill="#ffffff" />
+            </svg>
+          </span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Chandiwali &mdash; Google Map Directions</span>
+            <span class="lt-sublabel">003/15/B, Matruchhaya CHS, near Durga Mata Mandir Rd, Sangharsh Nagar</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </a>
+      </div>
+
+      <!-- BAR 7: INSTAGRAM (@hair.artistry.salon) -->
+      <div class="lt-item">
+        <a class="lt-bar" href="https://www.instagram.com/hair.artistry.salon?igsh=bXRmNWw1d2tpNXMz" target="_blank" rel="noopener noreferrer">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Instagram (@hair.artistry.salon)</span>
+            <span class="lt-sublabel">Reels, Colour Transformations &amp; Haircut Makeovers</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </a>
+      </div>
+
+      <!-- BAR 8: AWARDS, PHILOSOPHY & SALON POLICIES -->
+      <div class="lt-item">
+        <button id="bar-philosophy" type="button" class="lt-bar" onclick="toggleSection('drawer-philosophy', 'bar-philosophy')" aria-expanded="false">
+          <span class="lt-left-slot" aria-hidden="true"></span>
+          <span class="lt-label-wrap">
+            <span class="lt-label">Awards, Philosophy &amp; Salon Policies</span>
+            <span class="lt-sublabel">7+ Years Experience &bull; Award Winning Expert &bull; Terms &amp; Conditions</span>
+          </span>
+          <span class="lt-dots" aria-hidden="true">&#8942;</span>
+        </button>
+
+        <div id="drawer-philosophy" class="lt-drawer">
+          <div class="rc-section">
+            <div class="rc-sec-title">Our Philosophy &mdash; Honesty. Expertise. Personalised Care.</div>
+            <ul class="bullet-list">
+              <li><strong>7+ Years Experience &bull; Award Winning Expert:</strong> Personalised, tailor-made hair cutting, colouring, and treatments.</li>
+              <li><strong>Honest Hair Consultations:</strong> Complete transparency — we recommend only what your hair genuinely needs, with realistic advice and no false promises or pressure.</li>
+              <li><strong>Complimentary Hospitality:</strong> Enjoy complimentary <strong>Beverages &amp; Snacks</strong> during your salon visit.</li>
+            </ul>
+          </div>
+
+          <div class="rc-section">
+            <div class="rc-sec-title">Terms &amp; Conditions</div>
+            <ul class="bullet-list">
+              <li>Complimentary hair consultations are available to all clients.</li>
+              <li>All prices displayed on this rate card are inclusive of applicable taxes.</li>
+              <li>Gift vouchers are available and can be purchased for gifting.</li>
+              <li>Advance appointments are recommended and accommodated on a first-come, first-served basis.</li>
+              <li>Clients who miss an appointment without prior notice may be required to pay a non-refundable deposit before scheduling their next appointment.</li>
+              <li><strong>All payments made towards services are final and non-refundable ("No Refund Policy").</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Clean Linktree Footer -->
+    <footer class="lt-footer">
+      <p>Timings: 11 AM – 9 PM &bull; Chandiwali, Mumbai &bull; <a href="https://www.instagram.com/hair.artistry.salon?igsh=bXRmNWw1d2tpNXMz" target="_blank" rel="noopener noreferrer">@hair.artistry.salon</a></p>
+      <p>003/15/B, Matruchhaya CHS, near Durga Mata Mandir Road, Sangharsh Nagar, Chandiwali, Mumbai – 400 072</p>
+    </footer>
+  </main>
+
+  <!-- Bottom Floating White Pill -->
+  <div class="floating-bottom-wrap">
+    <a class="floating-pill" href="tel:+918976025700">
+      <span>&#128205; Sangharsh Nagar, Chandiwali &bull; Call 89760 25700</span>
+    </a>
+    <a class="floating-caption" href="https://wa.me/918976025700?text=Hi%20Hair%20Artistry%20(Chandiwali)%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+      Tap to Call or Message on WhatsApp
+    </a>
+  </div>
+
+  <script>
+    /* Night Mode Toggle with Persistent Storage */
+    function applyTheme(isDark, announce) {
+      document.body.classList.toggle('dark', isDark);
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      var btn = document.getElementById('themeToggleBtn');
+      if (btn) {
+        btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        btn.setAttribute('title', isDark ? 'Switch to Light Mode' : 'Toggle Night Mode');
+      }
+      if (announce) {
+        showToast(isDark ? 'Night Mode On' : 'Light Mode On');
+      }
+    }
+
+    function toggleNightMode() {
+      var nextDark = !document.body.classList.contains('dark');
+      applyTheme(nextDark, true);
+      try {
+        localStorage.setItem('hair_artistry_theme', nextDark ? 'dark' : 'light');
+      } catch (e) {}
+    }
+
+    (function initSavedTheme() {
+      try {
+        var saved = localStorage.getItem('hair_artistry_theme');
+        if (saved === 'dark') {
+          applyTheme(true, false);
+        }
+      } catch (e) {}
+    })();
+
+    /* Toggle any Linktree Bar Drawer cleanly */
+    function toggleSection(drawerId, barId) {
+      var drawer = document.getElementById(drawerId);
+      var bar = document.getElementById(barId);
+      if (!drawer || !bar) return;
+      var willOpen = !drawer.classList.contains('open');
+      drawer.classList.toggle('open', willOpen);
+      bar.classList.toggle('is-open', willOpen);
+      bar.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    }
+
+    /* Open a specific Linktree Bar Drawer */
+    function openSection(drawerId, barId) {
+      var drawer = document.getElementById(drawerId);
+      var bar = document.getElementById(barId);
+      if (!drawer || !bar) return;
+      drawer.classList.add('open');
+      bar.classList.add('is-open');
+      bar.setAttribute('aria-expanded', 'true');
+    }
+
+    /* Update WhatsApp booking anchor href dynamically */
+    function syncWhatsAppUrl() {
+      var nameEl = document.getElementById('bkName');
+      var phoneEl = document.getElementById('bkPhone');
+      var svcEl = document.getElementById('bkService');
+      var dateEl = document.getElementById('bkDate');
+      var timeEl = document.getElementById('bkTime');
+      var anchor = document.getElementById('waSubmitAnchor');
+      if (!anchor) return;
+
+      var msg = ["Hi Hair Artistry (Chandiwali), I'd like to book an appointment."];
+      if (nameEl && nameEl.value.trim()) msg.push("Name: " + nameEl.value.trim());
+      if (phoneEl && phoneEl.value.trim()) msg.push("Phone: " + phoneEl.value.trim());
+      if (svcEl && svcEl.value) msg.push("Service: " + svcEl.value);
+      if (dateEl && dateEl.value) msg.push("Preferred Date: " + dateEl.value);
+      if (timeEl && timeEl.value) msg.push("Preferred Time: " + timeEl.value);
+
+      anchor.href = "https://wa.me/918976025700?text=" + encodeURIComponent(msg.join("\n"));
+    }
+
+    /* One-tap Book button from Ratecard, Discounts, or Lookbook */
+    function selectServiceAndBook(serviceLabel) {
+      var svcEl = document.getElementById('bkService');
+      var banner = document.getElementById('selectedBanner');
+      if (svcEl && serviceLabel) {
+        var exists = false;
+        for (var i = 0; i < svcEl.options.length; i++) {
+          if (svcEl.options[i].value === serviceLabel) {
+            exists = true;
+            break;
+          }
+        }
+        if (!exists) {
+          var opt = document.createElement('option');
+          opt.value = serviceLabel;
+          opt.textContent = serviceLabel;
+          svcEl.insertBefore(opt, svcEl.firstChild);
+        }
+        svcEl.value = serviceLabel;
+      }
+      syncWhatsAppUrl();
+
+      if (banner) {
+        banner.textContent = "Selected: " + serviceLabel + " — choose your date & time (11 AM – 9 PM) below.";
+        banner.classList.add('show');
+      }
+
+      openSection('drawer-booking', 'bar-booking');
+      var barEl = document.getElementById('bar-booking');
+      if (barEl) {
+        barEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    /* Ratecard Category Tabs & Live Search */
+    var activeRateTab = 'all';
+
+    function setRateTab(cat, btnEl) {
+      activeRateTab = cat;
+      var pills = document.querySelectorAll('#drawer-ratecard .tab-pill');
+      for (var i = 0; i < pills.length; i++) {
+        pills[i].classList.remove('active');
+      }
+      if (btnEl) btnEl.classList.add('active');
+      filterRatecard();
+    }
+
+    function clearRatecardSearch() {
+      var inp = document.getElementById('rcSearchInput');
+      if (inp) {
+        inp.value = '';
+        filterRatecard();
+        inp.focus();
+      }
+    }
+
+    function filterRatecard() {
+      var inp = document.getElementById('rcSearchInput');
+      var clr = document.getElementById('rcClearBtn');
+      var noMatch = document.getElementById('rcNoMatch');
+      var query = inp ? inp.value.trim().toLowerCase() : '';
+
+      if (clr) clr.classList.toggle('show', query.length > 0);
+
+      var sections = document.querySelectorAll('#drawer-ratecard .rc-section');
+      var visibleSections = 0;
+
+      for (var s = 0; s < sections.length; s++) {
+        var sec = sections[s];
+        var secCat = sec.getAttribute('data-cat');
+        var catAllowed = (activeRateTab === 'all' || secCat === activeRateTab);
+
+        if (!catAllowed) {
+          sec.classList.add('is-hidden');
+          continue;
+        }
+
+        var items = sec.querySelectorAll('[data-q]');
+        if (!query) {
+          sec.classList.remove('is-hidden');
+          for (var k = 0; k < items.length; k++) {
+            items[k].classList.remove('is-hidden');
+          }
+          visibleSections++;
+          continue;
+        }
+
+        var secTitle = (sec.querySelector('.rc-sec-title') ? sec.querySelector('.rc-sec-title').textContent : '').toLowerCase();
+        var secDirectMatch = secTitle.indexOf(query) !== -1;
+        var matchedRows = 0;
+
+        for (var r = 0; r < items.length; r++) {
+          var item = items[r];
+          var searchable = (item.getAttribute('data-q') + ' ' + item.textContent).toLowerCase();
+          if (secDirectMatch || searchable.indexOf(query) !== -1) {
+            item.classList.remove('is-hidden');
+            matchedRows++;
+          } else {
+            item.classList.add('is-hidden');
+          }
+        }
+
+        if (matchedRows > 0 || secDirectMatch) {
+          sec.classList.remove('is-hidden');
+          visibleSections++;
+        } else {
+          sec.classList.add('is-hidden');
+        }
+      }
+
+      if (noMatch) {
+        noMatch.classList.toggle('is-hidden', visibleSections > 0);
+      }
+    }
+
+    /* Lookbook Category Filter */
+    function filterLookbook(cat, btnEl) {
+      var pills = document.querySelectorAll('#drawer-lookbook .tab-pill');
+      for (var i = 0; i < pills.length; i++) {
+        pills[i].classList.remove('active');
+      }
+      if (btnEl) btnEl.classList.add('active');
+
+      var cards = document.querySelectorAll('#drawer-lookbook .look-card');
+      for (var c = 0; c < cards.length; c++) {
+        var cardCat = cards[c].getAttribute('data-look');
+        cards[c].classList.toggle('is-hidden', !(cat === 'all' || cardCat === cat));
+      }
+    }
+
+    /* Share Button with Native Share + Clipboard Fallback */
+    function showToast(text) {
+      var t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = text;
+      t.classList.add('show');
+      setTimeout(function () {
+        t.classList.remove('show');
+      }, 2400);
+    }
+
+    function shareProfile() {
+      var url = window.location.href;
+      if (navigator.share) {
+        navigator.share({
+          title: 'Hair Artistry (@hair.artistry.salon) — Chandiwali',
+          text: 'Check out Hair Artistry Rate Card & Book Appointment in Chandiwali, Mumbai:',
+          url: url
+        }).catch(function () {});
+        return;
+      }
+      try {
+        var temp = document.createElement('textarea');
+        temp.value = url;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        showToast('Link copied to clipboard!');
+      } catch (e) {
+        showToast('Share @hair.artistry.salon');
+      }
+    }
+  </script>
+</body>
+</html>
